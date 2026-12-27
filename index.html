@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atandra Mahalder</title>
+<meta name="description" content="Atandra Mahalder — M.S. student in Electrical and Computer Engineering at the University of Florida. Vision-language models, 3D scene reconstruction, and reinforcement learning post-training.">
+<meta property="og:title" content="Atandra Mahalder">
+<meta property="og:description" content="M.S. student in ECE at the University of Florida working on vision-language models, 3D scene reconstruction, and reward design for RL post-training.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4e5f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#fbfaf7; --fg:#1c1c1a; --muted:#5c5c57; --rule:#e4e1da;
+    --accent:#1f4e5f; --accent-soft:#e7eff1; --card:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#141515; --fg:#e8e6e1; --muted:#a3a39c; --rule:#2a2c2c;
+      --accent:#7fb7c9; --accent-soft:#1b2a30; --card:#1a1c1c;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:17px/1.6 Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+  a:hover,a:focus-visible{border-bottom-color:var(--accent)}
+  .wrap{max-width:700px; margin:0 auto; padding:56px 20px 72px}
+  header{display:grid; grid-template-columns:1fr auto; gap:24px; align-items:start; margin-bottom:40px}
+  @media (max-width:560px){ header{grid-template-columns:1fr} header img{order:-1} }
+  h1{font-size:34px; line-height:1.15; margin:0 0 6px; font-weight:600; letter-spacing:-0.01em}
+  .role{color:var(--muted); margin:0 0 14px; font-size:17px}
+  .links{display:flex; flex-wrap:wrap; gap:6px 18px; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:14.5px; margin:0; padding:0; list-style:none}
+  .links a{color:var(--accent)}
+  header img{width:132px; height:132px; border-radius:8px; object-fit:cover; background:var(--accent-soft); border:1px solid var(--rule)}
+  h2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600; margin:40px 0 12px; padding-top:18px; border-top:1px solid var(--rule)}
+  p{margin:0 0 14px}
+  .pub{margin:0 0 18px; padding:0}
+  .pub li{list-style:none; margin:0 0 16px}
+  .pub .t{font-weight:600}
+  .pub .m{color:var(--muted); font-size:15.5px}
+  .pub .l{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:14px; margin-top:4px}
+  .pub .l a + a{margin-left:14px}
+  .now{display:grid; gap:12px}
+  .now div{padding:14px 16px; background:var(--card); border:1px solid var(--rule); border-radius:8px}
+  .now b{display:block; font-weight:600; margin-bottom:3px}
+  .now span{color:var(--muted); font-size:15.5px}
+  footer{margin-top:48px; padding-top:16px; border-top:1px solid var(--rule); color:var(--muted); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>Atandra Mahalder</h1>
+    <p class="role">M.S. student, Electrical and Computer Engineering<br>University of Florida</p>
+    <ul class="links">
+      <li><a href="mailto:atandramahalder@ufl.edu">Email</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+      <li><a href="https://github.com/AtandraMahalder">GitHub</a></li>
+      <!-- Replace with your Google Scholar profile URL, or delete this line -->
+      <li><a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a></li>
+      <li><a href="https://linkedin.com/in/atandra-mahalder">LinkedIn</a></li>
+    </ul>
+  </div>
+  <!-- Put a square photo named photo.jpg next to this file, or delete the img tag -->
+  <img src="photo.jpg" alt="Atandra Mahalder">
+</header>
+
+<section>
+  <p>I am a master's student in Electrical and Computer Engineering at the University of Florida, where I work with <a href="https://faculty.eng.ufl.edu/ewetz/">Dr. Rickard Ewetz</a> on vision-language models for 3D scene understanding. Before UF, I completed a B.S. in Computer Science at the University of Central Florida, summa cum laude, with a minor in Mathematics. I am applying to PhD programs for Fall 2027.</p>
+</section>
+
+<h2>Research</h2>
+<section>
+  <p>My research so far is on vision-language models that represent scenes as programs: structured, executable descriptions that can be rendered, measured, or computed with, rather than answered from directly. The main line of my graduate work, <a href="https://github.com/AtandraMahalder/Image2USD">Image2USD</a>, trains a VLM to reconstruct 3D scenes as structured, editable code from a single image. In extending it with reinforcement learning, I found that reward signals for tasks with several interacting correctness criteria are easy to game and hard to design, and that question has stayed with me. I am currently developing a training-free approach to estimate hidden physical quantities (friction coefficients, viscosity and elasticity) from video, which cannot be inferred from any single frame.</p>
+  <p>My interests are in reinforcement learning post-training, reward and preference design, and model-based RL in domains where the environment has to be learned.</p>
+</section>
+
+<h2>Current work</h2>
+<section class="now">
+  <div>
+    <b>Training-free estimation of physical properties from video</b>
+    <span>Master's thesis with Dr. Rickard Ewetz. A zero-shot approach, with no training or fine-tuning, for estimating properties such as friction, elasticity and viscosity from short videos.</span>
+  </div>
+</section>
+
+<h2>Publications</h2>
+<ul class="pub">
+  <li>
+    <div class="t">Image2USD: Scalable 3D Scene Reconstruction from a Single Image via Structured Scene Tokenization</div>
+    <div class="m"><u>Atandra Mahalder</u>, Chase Walker, Sumit Kumar Jha, Rickard Ewetz. <em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2027.</div>
+    <div class="l"><a href="image2usd.pdf">PDF</a><a href="https://github.com/AtandraMahalder/Image2USD">Code</a></div>
+  </li>
+  <li>
+    <div class="t">Improving the Robustness of Neural Networks to Adversarial Patch Attacks Using Masking and Attribution Analysis</div>
+    <div class="m"><u>Atandra Mahalder</u>. Honors Undergraduate Thesis, University of Central Florida, 2024.</div>
+    <div class="l"><a href="https://stars.library.ucf.edu/hut2024/5">Thesis</a></div>
+  </li>
+</ul>
+
+<footer>Last updated December 2026.</footer>
+
+</div>
+</body>
+</html>
